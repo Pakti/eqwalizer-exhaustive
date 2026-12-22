@@ -1,11 +1,11 @@
 # Project status: eqwalizer-strict
 
-Last reviewed against the code: 2026-11-30.
+Last reviewed against the code: 2026-12-14.
 
 The imported upstream baseline and tested ELP/OTP combination are recorded in
-[`upstream.json`](upstream.json). The latest synchronization is ELP `2026-11-30`,
-based on the 2026-11-20 checker with no subtree changes. See the
-[upgrade report](docs/upstream-upgrade-2026-11-30.md) for exact commits, protocol
+[`upstream.json`](upstream.json). The latest synchronization is ELP `2026-12-14`,
+based on the 2026-11-30 checker with updated clause coverage and an epp_dodger override. See the
+[upgrade report](docs/upstream-upgrade-2026-12-14.md) for exact commits, protocol
 changes, customization adaptations, validation and remaining limits.
 
 ## Current status
@@ -23,7 +23,7 @@ See the [README](README.md) for the executable-wrapper setup.
 
 Validation includes 64 Scala regression tests, JAR assembly, five synthetic
 process/IPC tests, and the fork-owned [literate Erlang feature suite](tests/exhaustiveness/README.md):
-53 source-based examples in ten modules, run through real ELP `2026-11-30` and
+53 source-based examples in ten modules, run through real ELP `2026-12-14` and
 OTP 27.3.4.1. Nine Python tests cover the source suite's runner, and eight offline
 Git tests cover synchronization tooling. The complete upstream ELP/Erlang suite
 has not been run here; targeted feature tests do not replace it.

@@ -1,8 +1,8 @@
 **This standalone fork adds conservative exhaustiveness checking, private record
 constructors, and strict comment directives to eqWAlizer. These features are on `main`.**
 
-Upstream baseline: [ELP `2026-11-30` (`6399010a0a40c62962828bb5d2c683c09dafc985`)](https://github.com/WhatsApp/erlang-language-platform/tree/6399010a0a40c62962828bb5d2c683c09dafc985/eqwalizer).
-See [the upgrade report](docs/upstream-upgrade-2026-11-30.md) for compatibility,
+Upstream baseline: [ELP `2026-12-14` (`69426e4913240e0a5d473d09ff4d40122816845a`)](https://github.com/WhatsApp/erlang-language-platform/tree/69426e4913240e0a5d473d09ff4d40122816845a/eqwalizer).
+See [the upgrade report](docs/upstream-upgrade-2026-12-14.md) for compatibility,
 customizations, validation results, and future upgrade instructions.
 
 ## Developing this fork

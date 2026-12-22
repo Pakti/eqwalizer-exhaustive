@@ -8,7 +8,7 @@ acceptance tests; they do not alter or depend on upstream's test suite.
 ## Run on Linux Mint
 
 You need Java 11+, sbt 1.10.10, Python 3.9+, Erlang/OTP and ELP.
-The tested combination is ELP **2026-11-30** and OTP **27.3.4.1** on Linux x86_64.
+The tested combination is ELP **2026-12-14** and OTP **27.3.4.1** on Linux x86_64.
 Use an ELP release asset built for your OTP major version. Use the same `erl` and
 `escript` as your working ELP installation, including a source-built installation.
 No system package installation is required by the tests.
@@ -38,11 +38,11 @@ does not install packages, copy sources into your runtime, or modify the OTP tre
 Keep the source tree and selected runtime version aligned. The normal automatic
 path does not add these overrides or impose this directory layout.
 
-Install the [pinned ELP release](https://github.com/WhatsApp/erlang-language-platform/releases/tag/2026-11-30)
+Install the [pinned ELP release](https://github.com/WhatsApp/erlang-language-platform/releases/tag/2026-12-14)
 and verify the downloaded asset's published SHA-256, if binary assets are available.
 Local validation used the Linux x86_64 OTP 27.3 release binary. CI builds
-ELP from `6399010a0a40c62962828bb5d2c683c09dafc985`. See the
-[upgrade report](../../docs/upstream-upgrade-2026-11-30.md) for test results.
+ELP from `69426e4913240e0a5d473d09ff4d40122816845a`. See the
+[upgrade report](../../docs/upstream-upgrade-2026-12-14.md) for test results.
 
 With the tools on PATH, run from the repository root:
 

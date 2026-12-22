@@ -25,7 +25,7 @@ subtree maps to this repository's root**. Consequently upstream's Scala project
 [`upstream.json`](upstream.json) is the authoritative imported baseline and
 separately records the tested ELP/OTP combination. CI reads its ELP pin from it.
 See [the synchronization guide](docs/synchronization.md) for the review/apply tool
-and [the latest upgrade report](docs/upstream-upgrade-2026-11-30.md) for provenance.
+and [the latest upgrade report](docs/upstream-upgrade-2026-12-14.md) for provenance.
 Do not maintain another independent current-baseline pin here.
 
 For an upgrade:
