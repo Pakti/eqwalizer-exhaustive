@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/WhatsApp/erlang-language-platform.git",
-  "commit": "f299499f3e7eeef7b91be3f96e846076083d590f",
+  "commit": "6399010a0a40c62962828bb5d2c683c09dafc985",
   "subtree": "eqwalizer",
   "tree": "bca61becd0e95e83ac9446375b566007c54d6323",
-  "release": "2026-11-20",
+  "release": "2026-11-30",
   "tested_elp": {
-    "commit": "f299499f3e7eeef7b91be3f96e846076083d590f",
-    "release": "2026-11-20",
+    "commit": "6399010a0a40c62962828bb5d2c683c09dafc985",
+    "release": "2026-11-30",
     "otp": "27.3.4.1"
   }
 }
